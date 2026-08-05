@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "Chris" }],
+        "Category": "Windows and Tasks",
+        "Description": "Pager showing a last-seen screenshot of each virtual desktop",
+        "Icon": "preferences-desktop-virtual",
+        "Id": "net.chris.deskpager",
+        "License": "GPL-2.0+",
+        "Name": "Desktop Pager (Screenshots)",
+        "Version": "1.0",
+        "Website": "https://github.com/ServerDestroyer/snappager"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
