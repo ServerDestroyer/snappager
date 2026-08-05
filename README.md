@@ -2,6 +2,8 @@
 
 A KDE Plasma 6 panel pager that shows **what each virtual desktop actually looks like** — on Wayland, where live thumbnails are impossible.
 
+![SnapPager in a panel: one screenshot tile per virtual desktop, current desktop highlighted](screenshot.png)
+
 Plasma's built-in Pager draws window outlines. KDE 3's KPager rendered live desktop contents, but that died with X11's ability to grab pixmaps from unmapped windows: on Wayland, windows on inactive desktops simply aren't composited, so *nothing* can render them live. SnapPager takes the pragmatic way out: it screenshots each desktop **at the moment you leave it** and shows those cached snapshots as clickable tiles.
 
 ## How it works
